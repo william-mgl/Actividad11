@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>{{ site_name }}</title>
+</head>
+<body>
+  <h1>{{ site_name }}</h1>
+  <p>Servidor: <b>{{ ansible_hostname }}</b></p>
+  <p>IP: <b>{{ ansible_default_ipv4.address }}</b></p>
+  <p>Puerto: <b>{{ host_port }}</b></p>
+  <hr>
+  <small>Página generada dinámicamente con Ansible & Jinja2</small>
+</body>
+</html>
